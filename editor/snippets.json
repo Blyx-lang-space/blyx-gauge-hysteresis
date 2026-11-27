@@ -1,0 +1,27 @@
+{
+  "gauge_hysteresis_start": {
+    "prefix": "gauge_hysteresis_start",
+    "body": "gauge_hysteresis_start()",
+    "description": "Gauge Hysteresis \u00b7 Raise and clear a flood-gauge advisory with a lower reset band using integer level units."
+  },
+  "gauge_hysteresis_step": {
+    "prefix": "gauge_hysteresis_step",
+    "body": "gauge_hysteresis_step(${1:snapshot}, ${2:event}, ${3:value})",
+    "description": "Gauge Hysteresis \u00b7 Raise and clear a flood-gauge advisory with a lower reset band using integer level units."
+  },
+  "gauge_hysteresis_command": {
+    "prefix": "gauge_hysteresis_command",
+    "body": "gauge_hysteresis_command(${1:snapshot})",
+    "description": "Gauge Hysteresis \u00b7 Raise and clear a flood-gauge advisory with a lower reset band using integer level units."
+  },
+  "gauge_hysteresis_replay": {
+    "prefix": "gauge_hysteresis_replay",
+    "body": "gauge_hysteresis_replay(${1:events}, ${2:values})",
+    "description": "Gauge Hysteresis \u00b7 Raise and clear a flood-gauge advisory with a lower reset band using integer level units."
+  },
+  "Import gauge_hysteresis": {
+    "prefix": "use_gauge_hysteresis",
+    "body": "use vendor::gauge_hysteresis::gauge_hysteresis;",
+    "description": "Import the installed Gauge Hysteresis module"
+  }
+}

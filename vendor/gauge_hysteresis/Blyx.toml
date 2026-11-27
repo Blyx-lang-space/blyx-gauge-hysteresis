@@ -1,0 +1,3 @@
+[package]
+name = "gauge_hysteresis"
+version = "0.1.1"

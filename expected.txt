@@ -1,0 +1,4 @@
+set_rise_level
+announce_high
+retain_advisory
+announce_clear
