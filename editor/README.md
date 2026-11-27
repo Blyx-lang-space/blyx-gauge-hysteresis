@@ -1,10 +1,12 @@
 # Gauge Hysteresis
 
-![Package logo](https://github.com/Rahulchaube1/blyx-gauge-hysteresis/raw/v0.1.1/editor/icon.png)
+![European bee-eater](https://github.com/Rahulchaube1/blyx-gauge-hysteresis/raw/v0.1.2/editor/icon.png)
 
 Raise and clear a flood-gauge advisory with a lower reset band using integer level units.
 
-Maps, environment and scientific acquisition · framework · 0.1.1
+Maps, environment and scientific acquisition · framework · 0.1.2
+
+Framework bird: European bee-eater.
 
 ## Drive the workflow
 
@@ -37,11 +39,11 @@ Run `blyxc native-run main.blyx` to reproduce `expected.txt`. Run `blyxc native-
 ## Try the published project
 
 ```sh
-nest demo gauge_hysteresis@0.1.1
+nest demo gauge_hysteresis@0.1.2
 blyxc native-run gauge_hysteresis-demo/main.blyx
 ```
 
-Install with `nest add gauge_hysteresis@0.1.1` and import `vendor::gauge_hysteresis::gauge_hysteresis`.
+Install with `nest add gauge_hysteresis@0.1.2` and import `vendor::gauge_hysteresis::gauge_hysteresis`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
 

@@ -2,7 +2,7 @@
   "name": "blyx-gauge-hysteresis",
   "displayName": "Gauge Hysteresis for Blyx",
   "publisher": "RahulChaube",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Raise and clear a flood-gauge advisory with a lower reset band using integer level units.",
   "license": "MIT",
   "engines": {

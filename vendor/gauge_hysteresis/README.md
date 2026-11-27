@@ -2,7 +2,9 @@
 
 Raise and clear a flood-gauge advisory with a lower reset band using integer level units.
 
-Maps, environment and scientific acquisition · framework · 0.1.1
+Maps, environment and scientific acquisition · framework · 0.1.2
+
+Framework bird: European bee-eater.
 
 ## Drive the workflow
 
@@ -31,10 +33,10 @@ blyxc native-run main.blyx -- set 12 level 12 level 11 level 10
 ## Try the published project
 
 ```sh
-nest demo gauge_hysteresis@0.1.1
+nest demo gauge_hysteresis@0.1.2
 blyxc native-run gauge_hysteresis-demo/main.blyx
 ```
 
-Install with `nest add gauge_hysteresis@0.1.1` and import `vendor::gauge_hysteresis::gauge_hysteresis`.
+Install with `nest add gauge_hysteresis@0.1.2` and import `vendor::gauge_hysteresis::gauge_hysteresis`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
