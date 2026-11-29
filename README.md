@@ -8,6 +8,9 @@ Maps, environment and scientific acquisition · framework · 0.1.2
 
 Framework bird: European bee-eater.
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-gauge-hysteresis](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-gauge-hysteresis.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-gauge-hysteresis)
+
 ## Drive the workflow
 
 Start with `gauge_hysteresis_start()`. For each event call `gauge_hysteresis_step(snapshot, event, value)`, persist the returned snapshot, and dispatch `gauge_hysteresis_command(snapshot)` to your application’s adapter. The host owns I/O, event ordering, duplicate detection and durable command delivery. A matching event produces one command. Rejected events retain the phase and saved quantity. An invalid snapshot yields an empty vector.
