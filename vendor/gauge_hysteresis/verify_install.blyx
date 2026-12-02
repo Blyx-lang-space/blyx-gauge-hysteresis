@@ -1,0 +1,14 @@
+use std::cli;
+use std::text;
+use verification;
+
+fn main() {
+    let failed = gauge_hysteresis_verify_install();
+    if failed != 0 {
+        stderr_line("gauge_hysteresis: installation check failed");
+        stderr_line(int_text(failed));
+        stderr_line(gauge_hysteresis_check_name(failed));
+        process_exit(1);
+    }
+    println!("gauge_hysteresis: installation checks passed");
+}
