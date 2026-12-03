@@ -1,0 +1,13 @@
+use std::cli;
+use gauge_hysteresis;
+use batch;
+
+fn main() {
+    let first = gauge_hysteresis_replay_chunk(gauge_hysteresis_start(), args_push(args_push(args_new(), "set"), "unrecognized"), [12.0, 0]);
+    let checkpoint = gauge_hysteresis_resume(first);
+    let tail = gauge_hysteresis_replay_chunk(checkpoint, args_push(args_push(args_push(args_new(), "level"), "level"), "level"), [12.0, 11.0, 10.0]);
+    println!("Accepted events before retry");
+    println!(at(first, 1));
+    println!(gauge_hysteresis_command(checkpoint));
+    println!(gauge_hysteresis_command(gauge_hysteresis_resume(tail)));
+}
