@@ -1,0 +1,16 @@
+use std::cli;
+use window;
+use gauge_hysteresis;
+
+fn main() {
+    let initial = gauge_hysteresis_cursor();
+    let first = gauge_hysteresis_replay_window(initial, 0, args_push(args_new(), "set"), [12.0]);
+    let remaining = args_push(args_push(args_push(args_push(args_new(), "set"), "level"), "level"), "level");
+    let values = [12.0, 12.0, 11.0, 10.0];
+    let finished = gauge_hysteresis_replay_window(first, 0, remaining, values);
+    let repeated = gauge_hysteresis_replay_window(finished, 0, remaining, values);
+    println!(at(first, 1));
+    println!(at(finished, 1));
+    println!(at(repeated, 1));
+    println!(gauge_hysteresis_command([at(repeated, 2), at(repeated, 3), at(repeated, 4)]));
+}
